@@ -3,6 +3,7 @@
 <!-- links:start -->
 [![Support me on Ko-fi](https://malura.de/assets/badge/kofi.svg)](https://malura.de/go/kofi?ref=mod-group-buffs)
 [![Check out my page](https://malura.de/assets/badge/malura.svg)](https://malura.de/go/site?ref=mod-group-buffs)
+[![Join the Discord](https://malura.de/assets/badge/discord.svg)](https://malura.de/go/discord?ref=mod-group-buffs)
 <!-- links:end -->
 
 An [AzerothCore](https://www.azerothcore.org/) module (WotLK 3.3.5a): **the more players in
@@ -43,6 +44,8 @@ Each effect has its own `Enable`, `PerMember` and `Max`. Global keys include
 
 Clone into your AzerothCore `modules/` directory and rebuild the worldserver. The module's
 SQL is applied automatically by the DB updater on the next world start.
+
+Bugs, questions, ideas: come to the [Discord](https://malura.de/go/discord?ref=mod-group-buffs).
 
 ## License
 
